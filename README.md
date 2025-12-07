@@ -45,8 +45,8 @@
 ---
 
 ## 📫 Contact Me
-- **Email:** yourmail@gmail.com  
-- **GitHub:** github.com/your-username  
+- **Email:** vedantitaywade8@gmail.com  
+- **GitHub:** github.com/vedantitaywade1 
 - **LinkedIn:** (add later when profile is ready)
 
 ---
