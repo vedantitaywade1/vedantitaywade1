@@ -1,16 +1,55 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm [Vedanti Taywade]</h1>
 
-<!--
-**vedantitaywade1/vedantitaywade1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  🚀 Aspiring Full-Stack Developer | BCA Final Year Student  
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 About Me
+- 🎓 Final year BCA student  
+- 🌱 Currently learning **HTML, CSS, JavaScript**  
+- 💻 Soon starting **React, Node.js, MongoDB**  
+- 🧩 Building projects daily and uploading them here  
+- 🎯 Goal: Get an internship by Feb–March 2025  
+- 🛠 Interested in **Frontend, Backend & Full-Stack Development**
+
+---
+
+## 🧠 Skills (Learning Path)
+### ✔ Current
+- HTML  
+- CSS  
+- JavaScript  
+- Git & GitHub  
+
+### 🚀 Coming Soon
+- React.js  
+- Node.js  
+- Express.js  
+- MongoDB  
+- REST APIs  
+- Full-Stack Projects  
+
+---
+
+## 📂 Projects (Will grow every week)
+- 🔹 Portfolio Website (HTML + CSS)  
+- 🔹 Beginner JavaScript Projects  
+- 🔹 Responsive Web Designs  
+- 🔹 Full-Stack MERN projects (coming soon)
+
+> I add projects regularly as I learn new concept.
+---
+
+---
+
+## 📫 Contact Me
+- **Email:** yourmail@gmail.com  
+- **GitHub:** github.com/your-username  
+- **LinkedIn:** (add later when profile is ready)
+
+---
+
+### ⭐ If you like my work, consider giving a star!
+
